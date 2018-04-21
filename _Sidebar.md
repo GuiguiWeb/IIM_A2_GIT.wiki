@@ -6,12 +6,6 @@
 + [Tags](https://github.com/GuiguiWeb/IIM_A2_GIT/wiki/Tags)
 
 
-— eee
-—— zzzzz
-— zdzdzdz
-
-* eeeee
-- eeee
-+ eeeeee
-*+ eeee
-*- eee
+* ee
+* eee
+⋅⋅* eeee
